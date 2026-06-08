@@ -1,0 +1,14 @@
+:root{ --bg:#f6f8fa; --card:#fff; --accent:#2b6cb0; --muted:#6b7280 }
+*{box-sizing:border-box}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;margin:0;background:var(--bg);color:#111}
+.app{max-width:640px;margin:48px auto;padding:24px;background:var(--card);border-radius:8px;box-shadow:0 6px 18px rgba(15,23,42,0.08)}
+h1{margin:0 0 12px;font-size:20px}
+#addForm{display:flex;gap:8px;margin-bottom:16px}
+#newTodo{flex:1;padding:10px;border:1px solid #e5e7eb;border-radius:6px}
+#addForm button{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:6px}
+ul#todos{list-style:none;padding:0;margin:0}
+ul#todos li{display:flex;align-items:center;justify-content:space-between;padding:10px;border-top:1px solid #f1f5f9}
+ul#todos li .left{display:flex;gap:10px;align-items:center}
+ul#todos li .text{max-width:520px}
+ul#todos li.done .text{opacity:0.6;text-decoration:line-through}
+.actions button{background:transparent;border:none;color:var(--muted);cursor:pointer;padding:6px}
